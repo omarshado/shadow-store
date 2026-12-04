@@ -16,11 +16,11 @@ An Egyptian clothing store, in Arabic and English. I built it and I run it. The 
 
 ## Screenshots
 
-![Home](home.png)
+<img src="https://github.com/user-attachments/assets/3db22a8d-002c-4767-b76e-dc3bb3a657e2" alt="Home page" width="800">
 
-![Products](products.png)
+<img src="https://github.com/user-attachments/assets/cb13a97f-9953-4e1d-aa23-1ba2ecd9b58b" alt="Products" width="800">
 
-<img src="mobile.png" alt="Mobile" width="300">
+<img src="https://github.com/user-attachments/assets/570316fa-c1bb-4a3f-8472-72e7dcc15fd0" alt="Mobile" width="300">
 
 ## Stack
 
